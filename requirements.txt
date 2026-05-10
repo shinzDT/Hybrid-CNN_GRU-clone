@@ -1,0 +1,7 @@
+tensorflow>=2.10,<2.16
+scikit-learn>=1.2
+numpy>=1.23
+androguard>=3.3
+tqdm
+matplotlib
+seaborn
